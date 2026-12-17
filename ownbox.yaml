@@ -14,3 +14,8 @@ install:
 commands:
   hotline-iosd:
     linux: ./ownbox.sh status
+
+dependencies:
+  - curl
+  - uv
+  - {name: tmux, optional: true}
