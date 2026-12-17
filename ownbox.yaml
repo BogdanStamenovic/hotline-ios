@@ -18,4 +18,6 @@ commands:
 dependencies:
   - curl
   - uv
-  - {name: tmux, optional: true}
+  - name: tmux
+    optional: true
+    reason: lets the daemon start an agent session in a tmux pane
