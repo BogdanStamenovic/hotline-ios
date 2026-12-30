@@ -1,0 +1,62 @@
+commit 4f9cba76f756137f25c814c2b94e0f602ff58a54
+run    52687574068
+frames 95
+
+MARK  21.988  went straight to the shell: launch argument configured the server
+MARK  40.297  cold auto-open fired: a channel is already open, backing out
+MARK  43.036  === drive begins ===
+MARK  43.036  scroll: three slow drags up
+MARK  51.611  scroll: two slow drags back down
+MARK  57.537  fling: fast flick up, let it decelerate
+MARK  61.672  fling: fast flick down, into the top rubber band
+MARK  65.513  swipe: drag a row left to rest the controls open
+MARK  68.636  swipe: close it again
+MARK  71.753  channel: tap a row
+MARK  75.135    tap 1: visible row data-1e, finished, sample ta
+MARK  82.456    tap 1 opened nothing
+MARK  82.898    tap 2: visible row data-1e, finished, sample ta
+MARK  87.340    channel opened on the SECOND tap -- the first was consumed closing a swiped row
+MARK  88.709    channel is open
+MARK  88.709  thread: slow scroll up
+MARK  97.877  thread: fling
+MARK 101.421  thread: pull past the top (74 pt arms 'load older')
+MARK 105.948  map: drag the ROUTE chip down to open
+MARK 106.684    found the route chip: Route. 3 phases.
+MARK 113.513  map: scrub the timeline
+MARK 122.019  map: scrub back
+MARK 128.826  map: drag the blind back up to close (grabber lives above y<90)
+MARK 131.369  back: interactive scrub from the left edge
+MARK 135.445  rest: re-open a channel so the final frame shows the newest rows
+MARK 302.503  === drive ends ===
+MARK   4.234  went straight to the shell: launch argument configured the server
+MARK   5.316  roster rendered
+
+VIEW map-close exists=true hittable=true
+VIEW map-close-worked routeGone=true chipBack=true
+VIEW chip-frame x=103 y=217 w=119 h=23 hittable=true enabled=true
+VIEW window (0.0, 0.0, 420.0, 912.0)
+VIEW controls view=true more=true delete-exists=false
+VIEW default sent=true tool=false prose=false
+VIEW default-chip Showing messages only. Tap for the full transcript.
+VIEW full sent=true tool=true prose=true
+VIEW full-chip Showing the full transcript. Tap for messages only.
+VIEW toggled=true
+PROSE chars=657 newlines=4 endsWithTail=true ellipsis=false
+
+-- the chip in the tree --
+    t =    95.80s Waiting 4.0s for "route-chip" Button to exist
+    t =    96.87s     Checking `Expect predicate `existsNoRetry == 1` for object "route-chip" Button`
+    t =    96.88s         Checking existence of `"route-chip" Button`
+    t =    97.80s     Checking `Expect predicate `existsNoRetry == 1` for object "route-chip" Button`
+    t =    97.80s         Checking existence of `"route-chip" Button`
+    t =    98.85s     Checking `Expect predicate `existsNoRetry == 1` for object "route-chip" Button`
+    t =    98.85s         Checking existence of `"route-chip" Button`
+    t =    99.80s     Checking `Expect predicate `existsNoRetry == 1` for object "route-chip" Button`
+    t =    99.80s         Checking existence of `"route-chip" Button`
+    t =    99.89s     Checking existence of `"route-chip" Button`
+
+-- build errors, if any --
+(none)
+
+-- test failures, if any --
+(none)
